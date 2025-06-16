@@ -1,1 +1,1 @@
-![supabase-schema-pbsuvimiamxezmrpxhaw (1)](https://github.com/user-attachments/assets/3be374ac-07cd-4376-ac2f-09d7f6632942)
+![supabase-schema-pbsuvimiamxezmrpxhaw (3)](https://github.com/user-attachments/assets/2909e76d-8955-46f5-879b-3e2e4da4906f)
